@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-panel" aria-labelledby="game-title">
+      <div class="header">
+        <div>
+          <p class="eyebrow">Classic board game</p>
+          <h1 id="game-title">Tic Tac Toe</h1>
+        </div>
+        <button class="icon-button" id="new-round" type="button" aria-label="Start a new round" title="New round">
+          &#8635;
+        </button>
+      </div>
+
+      <div class="status-row">
+        <p id="status" aria-live="polite">Player X starts</p>
+      </div>
+
+      <div class="scoreboard" aria-label="Scoreboard">
+        <div class="score-card active" data-player-card="X">
+          <span>Player X</span>
+          <strong id="score-x">0</strong>
+        </div>
+        <div class="score-card">
+          <span>Draws</span>
+          <strong id="score-draw">0</strong>
+        </div>
+        <div class="score-card" data-player-card="O">
+          <span>Player O</span>
+          <strong id="score-o">0</strong>
+        </div>
+      </div>
+
+      <div class="board" id="board" role="grid" aria-label="Tic Tac Toe board">
+        <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 1" data-index="0"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 2" data-index="1"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 3" data-index="2"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 1" data-index="3"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 2" data-index="4"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 3" data-index="5"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 1" data-index="6"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 2" data-index="7"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 3" data-index="8"></button>
+      </div>
+
+      <div class="actions">
+        <button id="reset-score" class="secondary-button" type="button">Reset score</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
